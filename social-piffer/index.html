@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Due contenuti per Impresa Piffer Walter</title>
+<meta name="description" content="Un carosello e un breve video per i social di Impresa Piffer Walter, preparati gratis da Stefano Pontalti.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Due contenuti per Impresa Piffer Walter">
+<meta property="og:description" content="Un carosello e un breve video con i vostri lavori, preparati gratis da Stefano Pontalti.">
+<meta property="og:url" content="https://stefanopontalti07-cloud.github.io/prototipi-2/social-piffer/">
+<meta property="og:image" content="https://stefanopontalti07-cloud.github.io/prototipi-2/social-piffer/assets/storia-01.jpg">
+<meta name="theme-color" content="#f4f0e8">
+<link rel="icon" href="assets/marchio.png">
+<style>
+@font-face{font-family:"Archivo Black";font-weight:400;font-display:swap;src:url(assets/fonts/archivo-black-normal-400-latin-45f5d4.woff2) format("woff2")}
+@font-face{font-family:"Archivo Black";font-weight:400;font-display:swap;src:url(assets/fonts/archivo-black-normal-400-latin-ext-297007.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F}
+@font-face{font-family:"Archivo";font-weight:400;font-display:swap;src:url(assets/fonts/archivo-normal-400-latin-2d6953.woff2) format("woff2")}
+@font-face{font-family:"Archivo";font-weight:400;font-display:swap;src:url(assets/fonts/archivo-normal-400-latin-ext-594978.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+1E00-1E9F}
+
+:root{--carta:#f4f0e8;--ink:#1c1b1a;--grigio:#5b5650;--verde:#b40162;--verde-testo:#b40162;--filo:#ddd6ca}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--carta);color:var(--ink);font:400 16px/1.55 "Archivo",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+.fascia{background:var(--ink);color:#fff;font:500 13px/1.3 "Archivo",Arial,sans-serif;padding:10px 18px;text-align:center;letter-spacing:.02em}
+.fascia::after{content:"";display:block;height:3px;margin:9px -18px -10px;background:var(--verde)}
+main{max-width:560px;margin:0 auto;padding:28px 18px 60px}
+h1 b{font-weight:800;color:var(--verde)}
+h1{font:400 clamp(30px,9vw,44px)/1.02 "Archivo Black","Arial Black",sans-serif;text-transform:uppercase;margin-bottom:14px}
+.intro{color:var(--grigio);margin-bottom:34px}
+.post{background:#fff;border:1px solid var(--filo);margin-bottom:38px}
+.chi{display:flex;align-items:center;gap:10px;padding:10px 12px;border-bottom:1px solid #ececea}
+.chi img{width:34px;height:34px;object-fit:contain}
+.chi b{font-weight:700;font-size:15px}
+.chi span{margin-left:auto;font-size:12px;color:var(--grigio)}
+video{display:block;width:100%;height:auto;aspect-ratio:9/16;background:var(--ink)}
+.testo{padding:12px 14px 4px;font-size:15px;white-space:pre-line}
+.testo b{font-weight:700}
+.tasti{display:flex;flex-direction:column;gap:8px;padding:12px 14px 16px}
+.tasti a{display:block;text-align:center;text-decoration:none;font-weight:600;font-size:16px;padding:14px 12px;border:1px solid var(--ink);color:var(--ink);background:var(--carta)}
+.tasti a.pieno{background:var(--ink);color:#fff}
+h2{font:400 24px/1.1 "Archivo Black","Arial Black",sans-serif;text-transform:uppercase;margin:0 0 6px}
+.dove{font-size:13px;color:var(--verde-testo);margin-bottom:12px;letter-spacing:.03em;font-weight:600}
+.conferma{background:#fff;border:1px solid var(--filo);border-top:4px solid var(--verde);padding:18px 18px 8px;margin-bottom:34px}
+.conferma li{margin:0 0 12px 20px}
+.firma{color:var(--grigio);font-size:15px}
+.firma a{color:var(--ink);font-weight:700}
+.giostra{position:relative}
+.scorri{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.scorri::-webkit-scrollbar{display:none}
+.scorri img{flex:0 0 100%;width:100%;height:auto;aspect-ratio:4/5;scroll-snap-align:center;scroll-snap-stop:always;display:block;cursor:pointer;-webkit-user-select:none;user-select:none}
+.frec{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.92);box-shadow:0 1px 5px rgba(0,0,0,.3);font:600 30px/46px Arial,sans-serif;color:#111;cursor:pointer;padding:0;transition:opacity .2s}
+.frec.sx{left:8px}.frec.dx{right:8px}
+.frec[disabled]{opacity:0;pointer-events:none}
+.punti{display:flex;justify-content:center;align-items:center;gap:0;padding:6px 0 0}
+.punti button{width:26px;height:26px;border:0;background:none;padding:0;cursor:pointer;display:flex;align-items:center;justify-content:center}
+.punti button i{width:8px;height:8px;border-radius:50%;background:#d0d0cb;display:block}
+.punti button.qui i{background:#272727}
+.aiuto{text-align:center;font-size:12.5px;color:#666;padding:2px 0 4px}
+
+</style>
+</head>
+<body>
+<div class="fascia">Preparati gratis da Stefano Pontalti per l'Impresa Piffer Walter</div>
+<main>
+  <h1>Due contenuti per <b>l'Impresa Piffer Walter</b></h1>
+  <p class="intro">Un carosello e un breve video, fatti solo con le foto e i testi del vostro sito. Guardateli dal telefono, come li vedrebbe chi vi segue.</p>
+
+  <h2>1. Il carosello: un'intonacatrice vista in televisione</h2>
+  <p class="dove">Instagram · Facebook · LinkedIn · 5 immagini</p>
+  <article class="post">
+    <div class="chi"><img src="assets/marchio.png" alt=""><b>impresapifferwalter</b><span id="conta">1 / 5</span></div>
+    <div class="giostra"><div class="scorri" id="scorri">
+      <img src="assets/storia-01.jpg" alt="1987: tutto è cominciato con un'intonacatrice vista in televisione" width="1080" height="1350">
+      <img src="assets/storia-02.jpg" alt="Walter ha poco più di vent'anni: col papà Alfredo apre un'impresa di intonaci, prima col trattore e poi col furgone OM" width="1080" height="1350">
+      <img src="assets/storia-03.jpg" alt="Poi arrivano il fratello Lucio e il cugino Ferruccio, la prima casa a Pressano e la terna, ancora in sede" width="1080" height="1350">
+      <img src="assets/storia-04.jpg" alt="Una stretta di mano in caneva: la Palazzina Eli a Lavis, 1999, il primo progetto immobiliare" width="1080" height="1350">
+      <img src="assets/storia-05.jpg" alt="Oggi, sempre da Lavis: nuove costruzioni, ristrutturazioni, chiavi in mano, carpenteria in legno, opere stradali e case in vendita" width="1080" height="1350">
+    </div>
+      <button class="frec sx" id="prec" type="button" aria-label="Immagine precedente">‹</button>
+      <button class="frec dx" id="succ" type="button" aria-label="Immagine successiva">›</button>
+    </div>
+    <div class="punti" id="punti"></div>
+    <p class="aiuto">Scorri col dito o tocca le frecce</p>
+    <p class="testo"><b>impresapifferwalter</b> Tutto è cominciato con un'intonacatrice vista in televisione.
+
+Nel 1987 Walter, poco più che ventenne, apre con il papà Alfredo un'impresa di intonaci: ai lavori nella Piana Rotaliana ci va col trattore, poi col primo furgone, un OM. Con il fratello Lucio e il cugino Ferruccio arriva la prima casa, a Pressano, e la terna che teniamo ancora in sede. Nel 1999, dopo una stretta di mano in caneva, la Palazzina Eli a Lavis.
+
+#lavis #pianarotaliana #impresaedile #costruzioni #trentino</p>
+    <div class="tasti">
+      <a class="pieno" href="assets/piffer-storia-linkedin.pdf" download>Scarica il PDF per LinkedIn</a>
+      <a href="assets/piffer-storia-instagram.zip" download>Scarica le 5 immagini</a>
+    </div>
+  </article>
+
+  <h2>2. Il video: tre lavori, tre anni</h2>
+  <p class="dove">Reel su Instagram e Facebook · video su LinkedIn · 17 secondi</p>
+  <article class="post">
+    <div class="chi"><img src="assets/marchio.png" alt=""><b>impresapifferwalter</b><span>Reel</span></div>
+    <video src="assets/piffer-tre-lavori.mp4" poster="assets/tre-lavori-copertina.jpg" controls playsinline muted loop preload="metadata"></video>
+    <p class="testo"><b>impresapifferwalter</b> Tre lavori, tre anni.
+
+2019, Lavis: copertura sostituita e facciate rifatte. 2020, Sopramonte: ristrutturazione e consolidamento strutturale. 2021, Zambana: una casa privata demolita e ricostruita.
+
+#lavis #sopramonte #zambana #ristrutturazioni #trentino</p>
+    <div class="tasti"><a class="pieno" href="assets/piffer-tre-lavori.mp4" download>Scarica il video</a></div>
+  </article>
+
+  <div class="conferma">
+    <h2>Da confermare prima di pubblicare</h2>
+    <ul>
+      <li>La storia viene dalla pagina «Storia» del vostro sito: l'intonacatrice vista in televisione, il trattore e il furgone OM, Lucio e Ferruccio, la prima casa a Pressano, la terna ancora in sede, la stretta di mano in caneva e la Palazzina Eli. È tutto giusto, e va bene raccontarla così?</li>
+      <li>Foto, anni e lavori del video vengono dalla pagina «Realizzazioni»: Lavis 2019, Sopramonte 2020, Zambana 2021. Le case sono di privati: va bene mostrarle?</li>
+      <li>Il logo è il disegno del vostro sito; se avete una versione più grande o per i social, uso quella.</li>
+    </ul>
+  </div>
+
+  <p class="firma">Stefano Pontalti · <a href="https://wa.me/393716863533">371 686 3533</a></p>
+</main>
+<script>
+(function(){
+const s=document.getElementById('scorri'), imgs=[...s.querySelectorAll('img')], N=imgs.length;
+const pp=document.getElementById('punti'), c=document.getElementById('conta');
+const sx=document.getElementById('prec'), dx=document.getElementById('succ');
+pp.innerHTML=imgs.map((_,i)=>'<button type="button" aria-label="Immagine '+(i+1)+'"><i></i></button>').join('');
+const dots=[...pp.children]; let cur=0;
+function stato(n){cur=n;dots.forEach((d,i)=>d.classList.toggle('qui',i===n));if(c)c.textContent=(n+1)+' / '+N;sx.disabled=n===0;dx.disabled=n===N-1}
+function vai(n){n=Math.max(0,Math.min(N-1,n));stato(n);const x=n*s.clientWidth;
+  try{s.scrollTo({left:x,behavior:'smooth'})}catch(e){s.scrollLeft=x}
+  setTimeout(()=>{if(Math.abs(s.scrollLeft-x)>4)s.scrollLeft=x},450)}
+s.addEventListener('scroll',()=>{if(!s.clientWidth)return;const n=Math.round(s.scrollLeft/s.clientWidth);if(n>=0&&n<N&&n!==cur)stato(n)},{passive:true});
+sx.addEventListener('click',()=>vai(cur-1));dx.addEventListener('click',()=>vai(cur+1));
+dots.forEach((d,i)=>d.addEventListener('click',()=>vai(i)));
+imgs.forEach(im=>im.addEventListener('click',e=>{const r=im.getBoundingClientRect();vai(e.clientX-r.left<r.width/3?cur-1:cur+1)}));
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')vai(cur+1);if(e.key==='ArrowLeft')vai(cur-1)});
+stato(0);
+})();
+</script>
+</body>
+</html>
