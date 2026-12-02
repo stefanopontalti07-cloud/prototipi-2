@@ -1,0 +1,458 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Al Brenta — albergo e ristorante a Levico Terme dal 1959</title>
+<meta name="description" content="Albergo e ristorante della famiglia Filippi a Levico Terme dal 1959: 21 camere aperte tutto l'anno, bar e ristorante dalle 6 a mezzanotte, in via Claudia Augusta 17.">
+<!-- anteprima WhatsApp: automazioni/controlli/anteprima-prototipo.py -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="Al Brenta: il sito rinnovato">
+<meta property="og:description" content="Prototipo gratuito preparato da Stefano Pontalti. Da guardare dal telefono, senza impegno.">
+<meta property="og:url" content="https://prova.stefanopontalti.com/al-brenta/">
+<meta property="og:image" content="https://prova.stefanopontalti.com/al-brenta/assets/og.jpg?v=202612021614">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Il sito rinnovato di Al Brenta su un telefono">
+<meta name="twitter:card" content="summary_large_image">
+<!-- /anteprima -->
+<meta name="theme-color" content="#f5f1e8">
+<style id="font-locali">
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-italic-400-latin-ext-7bf1b0.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-italic-400-latin-034fe9.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-normal-400-latin-ext-a10220.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-normal-400-latin-634389.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-normal-500-latin-ext-3ed042.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-normal-500-latin-4d22d5.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-normal-700-latin-ext-59dba5.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Alegreya Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/fonts/alegreya-sans-normal-700-latin-f8d8d1.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Libre Caslon Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/libre-caslon-display-normal-400-latin-ext-a9d2d1.woff2) format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+@font-face {
+  font-family: 'Libre Caslon Display';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/fonts/libre-caslon-display-normal-400-latin-db1e86.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+<style>
+:root {
+  --carta: #f5f1e8; --carta-2: #ece5d6; --inchiostro: #24211c; --tenue: #5b554b;
+  --facciata: #cfdde6; --blu: #34536a; --blu-scuro: #22394a;
+  --legno: #7b4f2c; --legno-2: #5e3a1f; --ottone: #c9a24d; --ottone-chiaro: #ecd38c; --ottone-scuro: #8a6720;
+  --verde: #4d6a3a; --rosso: #9b3b26;
+  --titoli: "Libre Caslon Display", Georgia, serif; --testo: "Alegreya Sans", system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { margin: 0; background: var(--carta); color: var(--inchiostro); font: 400 1.125rem/1.6 var(--testo); -webkit-font-smoothing: antialiased; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: var(--blu); }
+.giro { width: min(1180px, 100% - 32px); margin-inline: auto; }
+h1, h2, h3 { font-family: var(--titoli); font-weight: 400; line-height: 1.08; margin: 0; letter-spacing: -.005em; }
+h2 { font-size: clamp(2rem, 1.3rem + 3vw, 3.4rem); }
+p { margin: 0; }
+.salta { position: absolute; left: -999px; } .salta:focus { left: 16px; top: 16px; z-index: 50; background: #fff; padding: 8px 12px; }
+
+/* ---------- testata ---------- */
+.testata { position: sticky; top: 0; z-index: 20; background: rgba(245, 241, 232, .94); backdrop-filter: blur(6px); border-bottom: 1px solid rgba(36, 33, 28, .1); }
+.testata .giro { display: flex; align-items: center; gap: 24px; min-height: 64px; }
+.nome { font-family: var(--titoli); font-size: 1.7rem; text-decoration: none; color: var(--inchiostro); line-height: 1; }
+.nome small { display: block; font: 500 .72rem/1.2 var(--testo); letter-spacing: .2em; color: var(--tenue); margin-top: 3px; }
+.menu { display: flex; gap: 22px; margin-left: auto; }
+.menu a { color: var(--inchiostro); text-decoration: none; font-weight: 500; }
+.menu a:hover { color: var(--blu); text-decoration: underline; text-underline-offset: 4px; }
+.chiama { display: inline-flex; align-items: center; min-height: 44px; padding: 0 18px; border-radius: 3px; background: var(--blu-scuro); color: #fff; text-decoration: none; font-weight: 700; }
+@media (max-width: 860px) { .menu { display: none; } .testata .chiama { margin-left: auto; } }
+
+/* ---------- apertura: la bacheca delle chiavi ---------- */
+.apertura { padding: clamp(28px, 5vw, 64px) 0 clamp(40px, 6vw, 80px); background: var(--facciata); }
+.apertura .giro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); gap: clamp(28px, 5vw, 72px); align-items: center; }
+.apertura h1 { font-size: clamp(3.2rem, 2rem + 6vw, 6.4rem); color: var(--blu-scuro); }
+.apertura .sotto { font-size: clamp(1.2rem, 1rem + .7vw, 1.5rem); line-height: 1.45; margin-top: 14px; max-width: 30ch; color: var(--blu-scuro); }
+.apertura .orario { margin-top: 18px; font-weight: 500; color: var(--blu-scuro); }
+.azioni { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
+.bottone { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 22px; border-radius: 3px; font-weight: 700; text-decoration: none; font-size: 1.05rem; }
+.bottone--pieno { background: var(--blu-scuro); color: #fff; }
+.bottone--pieno:hover { background: #172836; }
+.bottone--chiaro { background: transparent; color: var(--blu-scuro); box-shadow: inset 0 0 0 2px var(--blu-scuro); }
+.bottone--chiaro:hover { background: rgba(34, 57, 74, .08); }
+@media (max-width: 860px) { .apertura .giro { grid-template-columns: 1fr; } }
+
+.bacheca { position: relative; border-radius: 6px; padding: 18px clamp(10px, 2vw, 22px) 26px;
+  background:
+    repeating-linear-gradient(92deg, rgba(0,0,0,.05) 0 2px, transparent 2px 9px, rgba(255,255,255,.035) 9px 10px, transparent 10px 23px),
+    linear-gradient(175deg, #8b5a33, var(--legno) 45%, var(--legno-2));
+  box-shadow: 0 1px 0 rgba(255,255,255,.18) inset, 0 -3px 0 rgba(0,0,0,.25) inset, 0 22px 40px -18px rgba(30, 20, 10, .55); }
+.targa { margin: 0 auto 16px; width: max-content; max-width: 100%; padding: 6px 18px 7px; border-radius: 3px; text-align: center;
+  background: linear-gradient(180deg, var(--ottone-chiaro), var(--ottone) 55%, var(--ottone-scuro));
+  box-shadow: 0 1px 0 rgba(255,255,255,.5) inset, 0 2px 4px rgba(0,0,0,.35); color: #4a3510; }
+.targa b { display: block; font: 400 1.25rem/1 var(--titoli); text-shadow: 0 1px 0 rgba(255,255,255,.4); }
+.targa span { font: 700 .62rem/1.4 var(--testo); letter-spacing: .28em; }
+.ganci { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); gap: 10px 4px; }
+.gancio { position: relative; display: flex; justify-content: center; padding-bottom: 4px; }
+.gancio::before { content: ""; position: absolute; top: 0; width: 10px; height: 10px; border-radius: 50%; z-index: 2;
+  background: radial-gradient(circle at 35% 35%, #fff3c4, var(--ottone) 45%, var(--ottone-scuro)); box-shadow: 0 2px 2px rgba(0,0,0,.45); }
+.chiave { position: relative; top: 4px; width: clamp(34px, 4vw, 48px); transform-origin: 50% 2px; cursor: pointer; background: none; border: 0; padding: 0; color: inherit; }
+.chiave svg { width: 100%; height: auto; overflow: visible; filter: drop-shadow(0 4px 3px rgba(0,0,0,.4)); }
+.chiave text { font-family: var(--titoli); }
+.chiave:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 4px; }
+.didascalia { margin-top: 14px; min-height: 2.9em; text-align: center; color: #f6ead0; font-size: 1rem; line-height: 1.45; }
+.didascalia b { font-family: var(--titoli); font-weight: 400; font-size: 1.25rem; color: #fff; }
+
+/* le chiavi arrivano: prima le 5 della locanda di nonna Angela (1959), poi le altre 16 */
+.anima .chiave { opacity: 0; }
+.anima.via .chiave { animation: arriva .5s cubic-bezier(.3,1.4,.5,1) both, dondola 2.4s ease-out both; animation-delay: var(--d), calc(var(--d) + .1s); }
+.chiave.tocca { animation: dondola 2.2s ease-out both !important; opacity: 1; }
+@keyframes arriva { from { opacity: 0; translate: 0 -26px; } to { opacity: 1; translate: 0 0; } }
+@keyframes dondola { 0% { rotate: 16deg; } 18% { rotate: -11deg; } 36% { rotate: 7deg; } 54% { rotate: -4deg; } 72% { rotate: 2deg; } 100% { rotate: 0deg; } }
+@media (prefers-reduced-motion: reduce) { .anima .chiave { opacity: 1; animation: none !important; } .chiave.tocca { animation: none !important; } }
+
+/* ---------- sezioni ---------- */
+.sezione { padding: clamp(56px, 8vw, 110px) 0; }
+.sezione + .sezione { border-top: 1px solid rgba(36, 33, 28, .1); }
+.due { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: clamp(28px, 5vw, 72px); align-items: start; }
+.due--giro { grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); }
+@media (max-width: 860px) { .due, .due--giro { grid-template-columns: 1fr; } }
+.testo > * + * { margin-top: 16px; }
+.testo h2 + p { margin-top: 20px; }
+.testo p { max-width: 56ch; color: #38342d; }
+.fatto { font-weight: 700; color: var(--inchiostro); }
+.foto { position: relative; }
+.foto img { width: 100%; border-radius: 3px; }
+.foto figcaption { font-size: .95rem; color: var(--tenue); margin-top: 8px; }
+.foto--storta { rotate: -1.2deg; box-shadow: 0 18px 30px -20px rgba(0,0,0,.5); background: #fff; padding: 10px 10px 0; }
+.foto--storta figcaption { padding: 2px 4px 10px; }
+.striscia { display: grid; grid-template-columns: 1.3fr 1fr; gap: 14px; margin-top: 18px; }
+.striscia img { height: 100%; object-fit: cover; border-radius: 3px; aspect-ratio: 4 / 3; }
+
+/* il ristorante */
+.ristorante { background: var(--carta); }
+.orari { display: inline-block; margin-top: 6px; padding: 12px 16px; border: 1px dashed rgba(36,33,28,.35); border-radius: 3px; font-weight: 500; background: #fffdf7; }
+
+/* le camere: righe come il cartellino appeso dietro la porta */
+.camere { background: var(--carta-2); }
+.cartellino { margin-top: 22px; padding: 22px 24px; background: #fffdf7; border-radius: 3px; box-shadow: 0 1px 0 rgba(0,0,0,.06), 0 14px 26px -20px rgba(0,0,0,.45); position: relative; }
+.cartellino::before { content: ""; position: absolute; top: 10px; left: 50%; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--carta-2); box-shadow: inset 0 1px 2px rgba(0,0,0,.35); }
+.cartellino h3 { font-size: 1.5rem; text-align: center; margin-top: 10px; }
+.cartellino ul { list-style: none; margin: 14px 0 0; padding: 0; columns: 2 220px; column-gap: 28px; }
+.cartellino li { padding: 7px 0; border-bottom: 1px dotted rgba(36,33,28,.3); break-inside: avoid; }
+
+/* la strada */
+.strada { background: var(--blu-scuro); color: #eef3f6; }
+.strada .testo p { color: #d6e2ea; }
+.strada .fatto { color: #fff; }
+.strada a { color: #fff; }
+.coppia { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.coppia img { aspect-ratio: 3 / 2; object-fit: cover; border-radius: 3px; }
+.elenco { list-style: none; padding: 0; margin: 18px 0 0; }
+.elenco li { padding: 10px 0; border-bottom: 1px solid rgba(255,255,255,.16); }
+.elenco li b { color: #fff; }
+
+/* la storia: gli anni incisi sui portachiavi */
+.anni { list-style: none; padding: 0; margin: 30px 0 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px; }
+@media (max-width: 860px) { .anni { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 600px) { .anni { grid-template-columns: 1fr; } }
+.anno { display: grid; grid-template-columns: 52px 1fr; gap: 14px; align-items: start; }
+.anno svg { width: 52px; height: auto; filter: drop-shadow(0 3px 2px rgba(0,0,0,.3)); }
+.anno h3 { font-size: 1.35rem; }
+.anno p { font-size: 1rem; color: #38342d; margin-top: 6px; }
+
+/* dove siamo */
+.dove dl { display: grid; grid-template-columns: max-content 1fr; gap: 10px 22px; margin: 22px 0 0; }
+.dove dt { font-weight: 700; }
+.dove dd { margin: 0; }
+
+/* piede */
+.piede { background: #1d1a16; color: #cfc7b8; padding: 40px 0 120px; font-size: .98rem; }
+.piede a { color: #fff; }
+.piede .nome { color: #fff; }
+.piede p + p { margin-top: 8px; }
+@media (min-width: 861px) { .piede { padding-bottom: 40px; } }
+
+/* barra in basso al telefono: un portachiavi */
+.barra { position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 30; display: none; gap: 8px; padding: 8px; border-radius: 30px 30px 30px 30px;
+  background: linear-gradient(180deg, var(--ottone-chiaro), var(--ottone) 50%, var(--ottone-scuro)); box-shadow: 0 10px 24px -8px rgba(0,0,0,.5); }
+.barra a { flex: 1; display: flex; align-items: center; justify-content: center; min-height: 48px; border-radius: 24px; font-weight: 700; text-decoration: none; color: #3d2b0b; }
+.barra a:first-child { background: var(--blu-scuro); color: #fff; }
+@media (max-width: 860px) { .barra { display: flex; } }
+</style>
+</head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+<header class="testata">
+  <div class="giro">
+    <a class="nome" href="#">Al Brenta<small>HOTEL · RISTORANTE</small></a>
+    <nav class="menu" aria-label="Menu">
+      <a href="#ristorante">Ristorante</a><a href="#camere">Camere</a><a href="#storia">La famiglia</a><a href="#dove">Dove siamo</a>
+    </nav>
+    <a class="chiama" href="tel:+390461706131">Chiama ora</a>
+  </div>
+</header>
+
+<main id="contenuto">
+<section class="apertura" aria-labelledby="t-apertura">
+  <div class="giro">
+    <div>
+      <h1 id="t-apertura">Al Brenta</h1>
+      <p class="sotto">Albergo e ristorante della famiglia Filippi, a Levico Terme dal 1959.</p>
+      <p class="orario">Bar e ristorante aperti tutti i giorni, dalle 6 a mezzanotte.</p>
+      <div class="azioni">
+        <a class="bottone bottone--pieno" href="tel:+390461706131">Chiama ora</a>
+        <a class="bottone bottone--chiaro" href="#camere">Le camere</a>
+      </div>
+    </div>
+    <div class="bacheca anima" data-bacheca>
+      <div class="targa"><b>Al Brenta</b><span>RECEPTION</span></div>
+      <ul class="ganci" data-ganci aria-label="Le chiavi delle 21 camere"></ul>
+      <p class="didascalia" data-didascalia aria-live="polite"><b>1959</b><br>la locanda di nonna Angela: 5 camere</p>
+    </div>
+  </div>
+</section>
+
+<section class="sezione ristorante" id="ristorante" aria-labelledby="t-rist">
+  <div class="giro due">
+    <div class="testo">
+      <h2 id="t-rist">Dal canederlo in brodo alla frittura di calamari</h2>
+      <p>In cucina ci sono Antonio, Filippo e Nicola, che scelgono ingredienti sani e genuini. Si mangia per il pasto di tutti i giorni, per un pranzo o una cena in famiglia, e per un banchetto o una festa di gruppo nella sala privata.</p>
+      <p>La veranda, aperta nel 2018, è il naturale ampliamento della sala: <span class="fatto">tra i fiocchi di neve d'inverno e gli alberi fioriti in estate</span>, con l'aria condizionata quando serve.</p>
+      <p class="orari">Tutti i giorni, dalle 6 a mezzanotte · menù con tanta scelta</p>
+      <div class="azioni"><a class="bottone bottone--pieno" href="tel:+390461706131">Prenota un tavolo</a></div>
+    </div>
+    <div>
+      <figure class="foto foto--storta">
+        <img src="assets/veranda-1600.webp" srcset="assets/veranda-800.webp 800w, assets/veranda-1600.webp 1600w" sizes="(min-width: 860px) 560px, 92vw" width="1600" height="1067" alt="La veranda di Al Brenta: tavoli apparecchiati di bianco e vetrate sul giardino" loading="lazy">
+        <figcaption>La veranda, sul giardino.</figcaption>
+      </figure>
+      <div class="striscia">
+        <img src="assets/piatto-1-800.webp" width="800" height="531" alt="Grigliata di pesce con capesante, gamberi e verdure" loading="lazy">
+        <img src="assets/interno-800.webp" width="800" height="534" alt="La sala del ristorante con le colonne in legno" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione camere" id="camere" aria-labelledby="t-camere">
+  <div class="giro due due--giro">
+    <figure class="foto">
+      <img src="assets/camera-1-1600.webp" srcset="assets/camera-1-800.webp 800w, assets/camera-1-1600.webp 1600w" sizes="(min-width: 860px) 560px, 92vw" width="1600" height="1066" alt="Una camera matrimoniale con le travi in legno e la portafinestra" loading="lazy">
+      <figcaption>Stile classico, arredate in legno: essenziali e funzionali.</figcaption>
+    </figure>
+    <div class="testo">
+      <h2 id="t-camere">21 camere, aperte tutto l'anno</h2>
+      <p>Per chi viaggia per lavoro e per chi viene a fare sport e a stare nella natura. Alcune guardano il paese e prendono il sole dal primo mattino, altre hanno il poggiolo con vista sull'altopiano della Vigolana.</p>
+      <p><span class="fatto">Da 15 a 20 m², fino a 3 persone.</span> Per le famiglie e i gruppi di amici c'è anche una quadrupla con due camere da letto e un bagno.</p>
+      <div class="cartellino">
+        <h3>In camera</h3>
+        <ul>
+          <li>Bagno con doccia e asciugacapelli</li>
+          <li>Poggiolo privato o terrazzo comune</li>
+          <li>Wi-Fi gratuito</li>
+          <li>Aria condizionata</li>
+          <li>TV satellitare e telefono</li>
+          <li>Cassaforte</li>
+          <li>Ascensore</li>
+          <li>Valsugana Card</li>
+        </ul>
+      </div>
+      <div class="azioni">
+        <a class="bottone bottone--pieno" href="mailto:info@albrenta.com?subject=Richiesta%20camera&amp;body=Buongiorno%2C%20vorrei%20sapere%20se%20avete%20una%20camera%20libera%20dal%20%20al%20%20per%20%20persone.%20Grazie.">Chiedi una camera</a>
+        <a class="bottone bottone--chiaro" href="tel:+390461706131">Chiama ora</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="sezione strada" aria-labelledby="t-strada">
+  <div class="giro due">
+    <div class="testo">
+      <h2 id="t-strada">Chi arriva in moto, in bici o in camper</h2>
+      <p>Siamo all'ingresso di Levico, sulla via Claudia Augusta, vicino al lago.</p>
+      <ul class="elenco">
+        <li><b>Tettoia per le moto</b> e ampio parcheggio privato</li>
+        <li><b>Deposito per le bici</b> e l'attrezzatura sportiva; noleggio bici con un partner</li>
+        <li><b>Parcheggio per i camper</b>, con le colonnine di ricarica elettrica</li>
+        <li><b>Fermata dell'autobus</b> davanti all'albergo</li>
+        <li>Lavanderia e stireria con un partner, su richiesta</li>
+      </ul>
+    </div>
+    <div class="coppia">
+      <img src="assets/moto-800.webp" width="600" height="400" alt="Moto parcheggiate davanti alla facciata azzurra di Al Brenta" loading="lazy">
+      <img src="assets/camper-800.webp" width="600" height="400" alt="Il parcheggio dei camper al tramonto, con le montagne dietro" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="sezione storia" id="storia" aria-labelledby="t-storia">
+  <div class="giro">
+    <div class="due">
+      <div class="testo">
+        <h2 id="t-storia">Tre generazioni di famiglia Filippi</h2>
+        <p>Dal 1959 l'albergo ristorante Al Brenta è della famiglia Filippi, che lo porta avanti di persona.</p>
+      </div>
+      <figure class="foto foto--storta">
+        <img src="assets/dettaglio-1-800.webp" width="600" height="400" alt="L'albergo Al Brenta visto dal giardino fiorito" loading="lazy">
+        <figcaption>L'albergo, dal giardino.</figcaption>
+      </figure>
+    </div>
+    <ol class="anni" data-anni>
+      <li class="anno" data-anno="1959"><span></span><div><h3>1959</h3><p>Una piccola locanda: la nonna Angela cucina piatti di casa e con 5 camere ospita la gente di passaggio.</p></div></li>
+      <li class="anno" data-anno="’80"><span></span><div><h3>Anni ’80</h3><p>Ristrutturazione e ampliamento, con la nuova generazione: i figli Renato e Giampaolo.</p></div></li>
+      <li class="anno" data-anno="2000"><span></span><div><h3>2000</h3><p>Giampaolo trasforma la trattoria in un albergo moderno con 21 camere e ampie sale aperte anche agli esterni.</p></div></li>
+      <li class="anno" data-anno="oggi"><span></span><div><h3>Oggi</h3><p>Giampaolo con la moglie Martina e i figli Nicola e Anna, insieme ai tanti collaboratori.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sezione dove" id="dove" aria-labelledby="t-dove">
+  <div class="giro due">
+    <div class="testo">
+      <h2 id="t-dove">Via Claudia Augusta 17, all'ingresso di Levico</h2>
+      <dl>
+        <dt>Telefono</dt><dd><a href="tel:+390461706131">0461 706131</a></dd>
+        <dt>Email</dt><dd><a href="mailto:info@albrenta.com">info@albrenta.com</a></dd>
+        <dt>Indirizzo</dt><dd>Via Claudia Augusta 17, 38056 Levico Terme (TN)</dd>
+        <dt>Orari</dt><dd>Tutti i giorni, dalle 6 a mezzanotte</dd>
+      </dl>
+      <div class="azioni">
+        <a class="bottone bottone--pieno" href="tel:+390461706131">Chiama ora</a>
+        <a class="bottone bottone--chiaro" href="https://www.google.com/maps/search/?api=1&amp;query=Al+Brenta+Via+Claudia+Augusta+17+Levico+Terme" target="_blank" rel="noopener">Apri la mappa</a>
+      </div>
+    </div>
+    <figure class="foto">
+      <img src="assets/esterno-1600.webp" srcset="assets/esterno-800.webp 800w, assets/esterno-1600.webp 1600w" sizes="(min-width: 860px) 560px, 92vw" width="1600" height="1067" alt="Tavolo apparecchiato in giardino con due calici di vino bianco" loading="lazy">
+      <figcaption>Il giardino, d'estate.</figcaption>
+    </figure>
+  </div>
+</section>
+</main>
+
+<footer class="piede">
+  <div class="giro">
+    <p><span class="nome">Al Brenta</span></p>
+    <p>Hotel Ristorante Al Brenta · Via Claudia Augusta 17, 38056 Levico Terme (TN) · P.IVA 02143660229</p>
+    <p>Telefono <a href="tel:+390461706131">0461 706131</a> · <a href="mailto:info@albrenta.com">info@albrenta.com</a></p>
+    <p>Prototipo preparato gratis da Stefano Pontalti, Civezzano · i contenuti vengono da albrenta.com</p>
+  </div>
+</footer>
+
+<nav class="barra" aria-label="Contatti veloci">
+  <a href="tel:+390461706131">Chiama ora</a>
+  <a href="mailto:info@albrenta.com?subject=Richiesta%20informazioni">Scrivi</a>
+</nav>
+
+<script>
+(function () {
+  'use strict';
+  // un portachiavi d'ottone col numero inciso, l'anello e la chiave
+  function portachiavi(n, piccolo) {
+    var id = 'g' + Math.random().toString(36).slice(2, 7);
+    return '<svg viewBox="0 0 48 118" aria-hidden="true">' +
+      '<defs><linearGradient id="' + id + '" x1="0" x2="1"><stop offset="0" stop-color="#8a6720"/><stop offset=".35" stop-color="#ecd38c"/><stop offset=".6" stop-color="#c9a24d"/><stop offset="1" stop-color="#7a5a1a"/></linearGradient></defs>' +
+      '<circle cx="24" cy="10" r="7" fill="none" stroke="url(#' + id + ')" stroke-width="2.6"/>' +
+      '<path d="M24 17 C35 17 41 28 41 46 C41 74 33 96 24 114 C15 96 7 74 7 46 C7 28 13 17 24 17Z" fill="url(#' + id + ')" stroke="#6e5214" stroke-width="1"/>' +
+      '<circle cx="24" cy="26" r="3.2" fill="#3b2a0c" opacity=".55"/>' +
+      '<text x="24.6" y="' + (piccolo ? 64 : 62) + '" text-anchor="middle" font-size="' + (String(n).length > 2 ? 13 : 20) + '" fill="#fff3c8" opacity=".6">' + n + '</text>' +
+      '<text x="24" y="' + (piccolo ? 63 : 61) + '" text-anchor="middle" font-size="' + (String(n).length > 2 ? 13 : 20) + '" fill="#4a3510">' + n + '</text>' +
+      '</svg>';
+  }
+
+  var ganci = document.querySelector('[data-ganci]');
+  var bacheca = document.querySelector('[data-bacheca]');
+  var didascalia = document.querySelector('[data-didascalia]');
+  var fermo = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (ganci) {
+    var html = '';
+    for (var i = 1; i <= 21; i++) {
+      // prima le 5 camere della locanda, una alla volta; poi le altre 16, in fretta
+      var d = i <= 5 ? (0.15 + (i - 1) * 0.16) : (1.25 + (i - 6) * 0.045);
+      html += '<li class="gancio"><button type="button" class="chiave" style="--d:' + d.toFixed(2) + 's" aria-label="Camera ' + i + '">' + portachiavi(i) + '</button></li>';
+    }
+    ganci.innerHTML = html;
+    var oggi = '<b>Oggi</b><br>21 camere, aperte tutto l’anno';
+    if (fermo) { didascalia.innerHTML = oggi; }
+    else {
+      requestAnimationFrame(function () { bacheca.classList.add('via'); });
+      setTimeout(function () { didascalia.innerHTML = oggi; }, 1250);
+    }
+    // toccando una chiave, dondola
+    ganci.addEventListener('click', function (e) {
+      var c = e.target.closest('.chiave');
+      if (!c || fermo) return;
+      c.classList.remove('tocca'); void c.offsetWidth; c.classList.add('tocca');
+    });
+  }
+  // gli anni della storia, incisi sui portachiavi
+  [].forEach.call(document.querySelectorAll('[data-anno] > span'), function (s) {
+    s.innerHTML = portachiavi(s.parentNode.dataset.anno, true);
+  });
+})();
+</script>
+</body>
+</html>
