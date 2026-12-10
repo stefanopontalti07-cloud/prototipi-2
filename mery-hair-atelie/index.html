@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Colorista ad Arco, biondo e balayage | Mery Hair Atelie</title>
+<meta name="description" content="Colorista ad Arco (TN): biondo su misura, teasylights, AirTouch, balayage e correzione colore. Guarda i lavori veri e prenota su WhatsApp.">
+<link rel="canonical" href="https://prova.stefanopontalti.com/mery-hair-atelie/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:site_name" content="Mery Hair Atelie">
+<meta property="og:title" content="Colorista ad Arco, biondo e balayage | Mery Hair Atelie">
+<meta property="og:description" content="Biondo su misura, correzione colore e ramati caldi ad Arco. Teasylights, AirTouch, balayage.">
+<meta property="og:image" content="https://prova.stefanopontalti.com/mery-hair-atelie/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://prova.stefanopontalti.com/mery-hair-atelie/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#F5F1EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://api.fontshare.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=supreme@400,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --panna:#F5F1EA; --nero:#221B16; --miele:#D8B27C; --rame:#B4561F; --castano:#4A342A;
+  --grigio:#6B615A; --linea:#DED7CC;
+  --titolo:'Archivo',system-ui,sans-serif; --corpo:'Supreme',system-ui,sans-serif;
+  --quint:cubic-bezier(0.22,1,0.36,1); --exp:cubic-bezier(0.16,1,0.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--panna);color:var(--nero);font-family:var(--corpo);
+  font-size:16.5px;line-height:1.65;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.wrap{width:min(1220px,92vw);margin-inline:auto}
+.tit{font-family:var(--titolo);font-variation-settings:'wdth' 112,'wght' 700;
+  text-transform:uppercase;letter-spacing:-.02em;line-height:.92}
+.salta{position:absolute;left:-9999px}
+.salta:focus{left:12px;top:12px;background:var(--nero);color:#fff;padding:10px 16px;z-index:60}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:30;background:var(--panna);border-bottom:2px solid var(--nero)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:12px 0}
+.marchio{font-family:var(--titolo);font-variation-settings:'wdth' 108,'wght' 700;
+  text-transform:uppercase;font-size:16px;letter-spacing:-.01em;text-decoration:none}
+nav{display:flex;gap:22px;font-size:13.5px;text-transform:uppercase;letter-spacing:.02em}
+nav a{text-decoration:none;color:var(--grigio);padding:4px 0}
+nav a:hover,nav a:focus-visible{color:var(--rame)}
+nav .cta{display:none}   /* la CTA dentro il menu serve solo quando è a tendina */
+.cta{display:inline-block;background:var(--rame);color:#fff;text-decoration:none;
+  font-family:var(--titolo);font-variation-settings:'wdth' 105,'wght' 600;
+  text-transform:uppercase;font-size:13.5px;letter-spacing:.01em;padding:12px 20px;
+  transition:background .2s var(--quint),transform .13s var(--quint)}
+.cta:hover{background:#96430F}
+.cta:active{transform:translateY(1px)}
+.cta.scuro{background:var(--nero)}
+.cta.scuro:hover{background:#3B2E25}
+.cta.chiara{background:transparent;color:inherit;border:2px solid currentColor}
+.cta.chiara:hover{background:var(--nero);color:var(--panna);border-color:var(--nero)}
+:focus-visible{outline:2px solid var(--rame);outline-offset:3px}
+.marchio .zona{color:var(--grigio)}
+
+/* pulsante menu: esiste solo sotto i 900px */
+.hamburger{display:none;background:none;border:2px solid var(--nero);padding:9px 10px;
+  cursor:pointer;line-height:0}
+.hamburger span{display:block;width:22px;height:2px;background:var(--nero);
+  transition:transform .22s var(--quint),opacity .16s linear}
+.hamburger span + span{margin-top:5px}
+header.aperto .hamburger span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+header.aperto .hamburger span:nth-child(2){opacity:0}
+header.aperto .hamburger span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
+
+@media(max-width:900px){
+  .bar{justify-content:space-between;padding:12px 0;position:relative}
+  .bar > .cta{display:none}        /* la CTA in testata sparisce: resta quella nel menu */
+  .hamburger{display:block}
+  nav{display:none;position:absolute;top:100%;left:calc(-4vw);right:calc(-4vw);
+    flex-direction:column;gap:0;background:var(--panna);
+    border-bottom:2px solid var(--nero);padding:0 4vw 10px;font-size:15px}
+  header.aperto nav{display:flex}
+  nav a{padding:16px 0;border-top:1px solid var(--linea);color:var(--nero)}
+  nav a:first-child{border-top:none}
+  nav .cta{display:block;margin:12px 0 6px;text-align:center;color:#fff}
+}
+@media(max-width:560px){.marchio .zona{display:none}}
+
+/* ---------- hero ---------- */
+.hero{padding:clamp(34px,5vw,64px) 0 0}
+.hero h1{font-size:clamp(2.5rem,8.6vw,6.4rem);margin:0 0 clamp(18px,3vw,30px);max-width:15ch}
+.hero h1 u{text-decoration:none;color:var(--rame)}
+.heroRiga{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(18px,3vw,44px);align-items:end;
+  padding-bottom:clamp(28px,4vw,52px)}
+.heroRiga p{margin:0;max-width:46ch;color:#3E362F;font-size:1.12rem}
+.riga-dati{margin-top:12px!important;font-size:.94rem!important;color:var(--grigio)!important}
+.azioni{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-top:22px}
+.tel{color:var(--grigio);text-decoration:none;font-size:14.5px;border-bottom:1px solid var(--linea)}
+.tel:hover{color:var(--rame)}
+@media(max-width:820px){.heroRiga{grid-template-columns:1fr;gap:12px}}
+
+/* ---------- nuancier ---------- */
+.nuancier{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.tono{position:relative;overflow:hidden;margin:0}
+.tono img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform 5s var(--quint)}
+.tono:hover img{transform:scale(1.04)}
+.tono b{position:absolute;left:0;bottom:0;right:0;font-family:var(--titolo);
+  font-variation-settings:'wdth' 105,'wght' 600;text-transform:uppercase;font-size:13px;
+  letter-spacing:.03em;padding:10px 14px;color:#fff;background:rgba(34,27,22,.72)}
+.tono img{clip-path:inset(0 0 0 0)}
+@media(max-width:700px){.nuancier{grid-template-columns:1fr 1fr}.tono:nth-child(3){display:none}}
+
+/* ---------- bande ---------- */
+.banda{padding:clamp(52px,8vw,96px) 0}
+.banda h2{font-size:clamp(1.9rem,4.4vw,3.4rem);margin:0 0 12px;max-width:18ch}
+.sotto{color:var(--grigio);max-width:56ch;margin:0 0 36px;font-size:1.02rem}
+.banda.miele{background:var(--miele);color:#2A1D0F}
+.banda.miele .sotto{color:#4B3418}
+.banda.castano{background:var(--castano);color:#F3EAE0}
+.banda.castano .sotto{color:#CDBBAC}
+.banda.scura{background:var(--nero);color:#F3EAE0}
+.banda.scura .sotto{color:#BFB2A7}
+
+/* ---------- servizi ---------- */
+.voce{display:grid;grid-template-columns:.85fr 1.5fr;gap:26px;padding:22px 0;
+  border-top:2px solid currentColor;align-items:baseline}
+.voce:last-of-type{border-bottom:2px solid currentColor}
+.voce h3{font-family:var(--titolo);font-variation-settings:'wdth' 108,'wght' 600;
+  text-transform:uppercase;font-size:1.05rem;margin:0;letter-spacing:-.005em}
+.voce p{margin:0;opacity:.88}
+@media(max-width:700px){.voce{grid-template-columns:1fr;gap:6px}}
+
+/* ---------- lavori ---------- */
+.lavori{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.lavori figure{margin:0;overflow:hidden;aspect-ratio:4/5}
+.lavori img{width:100%;height:100%;object-fit:cover;transition:transform 5s var(--quint)}
+.lavori figure:hover img{transform:scale(1.04)}
+@media(max-width:700px){.lavori{grid-template-columns:repeat(2,1fr)}
+  .lavori figure{aspect-ratio:3/4}}
+.dopo-lavori{display:flex;align-items:center;gap:22px;flex-wrap:wrap;margin-top:30px}
+.dopo-lavori p{margin:0;max-width:44ch;color:#3E362F}
+
+/* ---------- consulenza + prezzi ---------- */
+.passi{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3vw,40px);margin-bottom:44px}
+.passi h3{font-family:var(--titolo);font-variation-settings:'wdth' 106,'wght' 600;
+  text-transform:uppercase;font-size:.98rem;margin:0 0 8px;padding-top:14px;
+  border-top:2px solid currentColor}
+.passi p{margin:0;opacity:.88;font-size:.98rem}
+@media(max-width:760px){.passi{grid-template-columns:1fr;gap:18px}}
+.listino{width:100%;border-collapse:collapse}
+.listino td{padding:13px 0;border-bottom:1px solid rgba(243,234,224,.22);vertical-align:baseline}
+.listino td:last-child{text-align:right;white-space:nowrap;
+  font-family:var(--titolo);font-variation-settings:'wdth' 100,'wght' 600}
+.listino small{display:block;opacity:.6;font-size:.86rem}
+.daconfermare{color:var(--miele)}
+.avviso{margin-top:18px;font-size:.94rem;opacity:.8;max-width:62ch}
+
+/* ---------- chi sono ---------- */
+.chi{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(26px,5vw,64px);align-items:center}
+.chi img{width:100%;aspect-ratio:4/5;object-fit:cover}
+.chi p{max-width:56ch}
+.citazione{font-family:var(--titolo);font-variation-settings:'wdth' 104,'wght' 600;
+  text-transform:uppercase;font-size:1.05rem;line-height:1.3;color:var(--rame);margin-top:22px}
+@media(max-width:820px){.chi{grid-template-columns:1fr}}
+
+/* ---------- recensioni ---------- */
+.voto{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:10px}
+.voto b{font-family:var(--titolo);font-variation-settings:'wdth' 110,'wght' 700;
+  font-size:clamp(3rem,9vw,5.4rem);line-height:1}
+.stelle{letter-spacing:.14em;color:var(--miele);font-size:1.3rem}
+
+/* ---------- dove ---------- */
+.dove{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,4vw,64px)}
+.orari{width:100%;border-collapse:collapse;font-size:15.5px}
+.orari td{padding:10px 0;border-bottom:1px solid rgba(243,234,224,.22)}
+.orari td:last-child{text-align:right;opacity:.78}
+.orari tr.chiuso td{opacity:.55}
+.indirizzo{font-style:normal;line-height:1.9;margin:0 0 22px}
+/* il widget prenotazioni prende la faccia del sito: spigoli vivi, niente ombre */
+#prenota-widget #pw-panel{max-width:none;border-radius:0!important;box-shadow:none!important;
+  background:var(--panna)!important;border:2px solid var(--nero);font-family:var(--corpo)!important}
+#prenota-widget .pw-header{border-radius:0!important;font-family:var(--titolo);
+  font-variation-settings:'wdth' 106,'wght' 600;text-transform:uppercase;letter-spacing:.02em}
+#prenota-widget input,#prenota-widget select,#prenota-widget textarea{border-radius:0!important;
+  border:1px solid #B9AFA3!important;background:#fff!important}
+#prenota-widget #pw-invia{border-radius:0!important;font-family:var(--titolo);
+  font-variation-settings:'wdth' 105,'wght' 600;text-transform:uppercase;letter-spacing:.01em}
+#prenota-widget + .orari,#prenota-widget ~ .orari{margin-top:28px}
+@media(max-width:820px){.dove{grid-template-columns:1fr}}
+
+footer{background:var(--nero);color:#CDC2B8;padding:30px 0 88px;font-size:14.5px}
+footer a{color:#fff;text-decoration:none;border-bottom:1px solid #4A3B31}
+.piede{display:flex;gap:10px 26px;flex-wrap:wrap;justify-content:space-between}
+
+/* ---------- barra mobile ---------- */
+.barraMobile{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;
+  gap:1px;background:var(--nero);border-top:2px solid var(--nero)}
+.barraMobile a{flex:1;text-align:center;padding:14px 6px;text-decoration:none;
+  font-family:var(--titolo);font-variation-settings:'wdth' 104,'wght' 600;
+  text-transform:uppercase;font-size:13px;background:var(--rame);color:#fff}
+.barraMobile a.secondo{background:var(--panna);color:var(--nero)}
+@media(max-width:760px){.barraMobile{display:flex}}
+
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .tono:hover img,.lavori figure:hover img{transform:none}
+}
+</style>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a4ec47140f614a20b98b8b9c24feddf1"}'></script><!-- End Cloudflare Web Analytics --></head>
+<body>
+<a class="salta" href="#contenuto">Vai al contenuto</a>
+
+<header>
+  <div class="wrap bar">
+    <a class="marchio" href="#top">Mery Hair Atelie<span class="zona"> — Arco</span></a>
+    <nav id="menu" aria-label="Sezioni del sito">
+      <a href="#colore">Colore</a>
+      <a href="#lavori">Lavori</a>
+      <a href="#prima-volta">Prima volta</a>
+      <a href="#mery">Chi sono</a>
+      <a href="#dove">Dove sono</a>
+      <a class="cta" href="https://wa.me/393451013491?text=Ciao%20Mery%2C%20vorrei%20un%20appuntamento" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+    </nav>
+    <button class="hamburger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Apri il menu">
+      <span></span><span></span><span></span>
+    </button>
+    <a class="cta" href="https://wa.me/393451013491?text=Ciao%20Mery%2C%20vorrei%20un%20appuntamento" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+  </div>
+</header>
+
+<main id="contenuto">
+<div class="wrap hero" id="top">
+  <h1 class="tit">Biondo, rame, castano ad Arco. <u>Il tuo tono</u> esiste già.</h1>
+  <div class="heroRiga">
+    <div>
+      <p>Sono Mery, colorista ad Arco. Teasylights, AirTouch, balayage e correzione colore:
+         il tono giusto non si sceglie da un catalogo, si costruisce sui tuoi capelli.</p>
+      <p class="riga-dati">Via S. Caterina, 35, Arco TN · su appuntamento, da martedì a sabato</p>
+    </div>
+    <div class="azioni">
+      <a class="cta scuro" href="https://wa.me/393451013491?text=Ciao%20Mery%2C%20vorrei%20un%20appuntamento" target="_blank" rel="noopener">Prenota su WhatsApp</a>
+      <a class="tel" href="tel:+390464873636">o chiama lo 0464 873636</a>
+    </div>
+  </div>
+</div>
+
+<div class="nuancier">
+  <figure class="tono"><img src="assets/foto/biondo-champagne-1.webp"
+      srcset="assets/foto/biondo-champagne-1-sm.webp 700w, assets/foto/biondo-champagne-1.webp 720w"
+      sizes="(max-width:700px) 50vw, 33vw" width="720" height="960"
+      alt="Biondo champagne realizzato con teasylights nel salone di Arco"><b>Biondo · teasylights</b></figure>
+  <figure class="tono"><img src="assets/foto/rame-vivo.webp"
+      srcset="assets/foto/rame-vivo-sm.webp 700w, assets/foto/rame-vivo.webp 1080w"
+      sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1440"
+      alt="Capelli ramati con riflessi rame acceso"><b>Rame · caldi</b></figure>
+  <figure class="tono"><img src="assets/foto/castano-sfumato-2.webp"
+      srcset="assets/foto/castano-sfumato-2-sm.webp 700w, assets/foto/castano-sfumato-2.webp 1080w"
+      sizes="33vw" width="1080" height="1080"
+      alt="Castano con sfumature chiare sulle lunghezze"><b>Castano · sfumature</b></figure>
+</div>
+
+<section class="banda miele" id="colore">
+  <div class="wrap">
+    <h2 class="tit">Quello che faccio</h2>
+    <p class="sotto">Il taglio e la piega ci sono. Ma il mestiere, qui, è il colore: è quello per
+       cui le clienti tornano e quello su cui continuo a studiare.</p>
+    <div class="voce"><h3>Biondo su misura</h3><p>Teasylights, AirTouch, balayage, schiariture. Ogni testa parte da un punto diverso: si decide insieme dove arrivare, anche in più passaggi se il capello lo richiede.</p></div>
+    <div class="voce"><h3>Correzione colore</h3><p>Tinte che non vengono via, ricrescite dure, riflessi virati, schiariture fatte male altrove. Si sistema per gradi, tenendo il capello.</p></div>
+    <div class="voce"><h3>Ramati e caldi</h3><p>Rame, miele, nocciola. Toni che accendono l'incarnato e si notano senza urlare.</p></div>
+    <div class="voce"><h3>Taglio e piega</h3><p>Donna e uomo, piega, acconciature per le occasioni.</p></div>
+    <div class="voce"><h3>Capelli sani</h3><p>Trattamenti ricostruttivi e gloss con Redken e Kevin Murphy: il colore dura se sotto c'è un capello in salute.</p></div>
+  </div>
+</section>
+
+<section class="banda" id="lavori">
+  <div class="wrap">
+    <h2 class="tit">Fatti qui, su clienti vere</h2>
+    <p class="sotto">Nessuna foto comprata: sono lavori del salone di via Santa Caterina,
+       fotografati appena finito il servizio.</p>
+    <div class="lavori">
+      <figure><img src="assets/foto/miele-onde-1.webp" srcset="assets/foto/miele-onde-1-sm.webp 700w, assets/foto/miele-onde-1.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1350" alt="Capelli color miele con onde larghe" loading="lazy"></figure>
+      <figure><img src="assets/foto/biondo-luminoso-1.webp" srcset="assets/foto/biondo-luminoso-1-sm.webp 700w, assets/foto/biondo-luminoso-1.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1440" alt="Biondo luminoso con schiariture morbide" loading="lazy"></figure>
+      <figure><img src="assets/foto/ramato-corto.webp" srcset="assets/foto/ramato-corto-sm.webp 700w, assets/foto/ramato-corto.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1440" alt="Taglio corto in tono ramato" loading="lazy"></figure>
+      <figure><img src="assets/foto/castano-lucido-bob.webp" srcset="assets/foto/castano-lucido-bob-sm.webp 700w, assets/foto/castano-lucido-bob.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1350" alt="Bob castano lucido con riflessi caldi" loading="lazy"></figure>
+      <figure><img src="assets/foto/biondo-onde-lunghe.webp" srcset="assets/foto/biondo-onde-lunghe-sm.webp 700w, assets/foto/biondo-onde-lunghe.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1440" alt="Biondo su capelli lunghi ondulati" loading="lazy"></figure>
+      <figure><img src="assets/foto/correzione-colore.webp" srcset="assets/foto/correzione-colore-sm.webp 700w, assets/foto/correzione-colore.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1440" alt="Risultato di una correzione di colore su base castana" loading="lazy"></figure>
+      <figure><img src="assets/foto/teasylights-biondo.webp" srcset="assets/foto/teasylights-biondo-sm.webp 700w, assets/foto/teasylights-biondo.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1350" alt="Biondo realizzato con tecnica teasylights" loading="lazy"></figure>
+      <figure><img src="assets/foto/rosso-lungo.webp" srcset="assets/foto/rosso-lungo-sm.webp 700w, assets/foto/rosso-lungo.webp 720w" sizes="(max-width:700px) 50vw, 33vw" width="720" height="960" alt="Rosso intenso su capelli lunghi lisci" loading="lazy"></figure>
+      <figure><img src="assets/foto/castano-caramello.webp" srcset="assets/foto/castano-caramello-sm.webp 700w, assets/foto/castano-caramello.webp 1080w" sizes="(max-width:700px) 50vw, 33vw" width="1080" height="1440" alt="Castano con sfumature caramello" loading="lazy"></figure>
+    </div>
+    <div class="dopo-lavori">
+      <p>Ne hai visto uno che ti somiglia? Mandami la foto e ti dico cosa serve per arrivarci.</p>
+      <a class="cta" href="https://wa.me/393451013491?text=Ciao%20Mery%2C%20ho%20visto%20un%20lavoro%20sul%20sito%20e%20vorrei%20una%20cosa%20simile" target="_blank" rel="noopener">Mandami la foto su WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<section class="banda castano" id="prima-volta">
+  <div class="wrap">
+    <h2 class="tit">Come funziona la prima volta</h2>
+    <p class="sotto">Se non ci conosciamo, il colore non parte al buio: prima si guarda cosa c'è
+       sui tuoi capelli e cosa si può ottenere davvero.</p>
+    <div class="passi">
+      <div>
+        <h3>Si guarda insieme</h3>
+        <p>Mi mandi una foto su WhatsApp o passi in salone. Ti dico cosa è possibile fare, in quanti
+           passaggi e con che tempi: se una cosa non si può fare bene, te lo dico prima.</p>
+      </div>
+      <div>
+        <h3>Si sceglie il tono</h3>
+        <p>Non un numero di cartella: si parte dalla tua base, dal taglio e da quanto tempo hai
+           voglia di dedicare al mantenimento.</p>
+      </div>
+      <div>
+        <h3>Si mantiene</h3>
+        <p>Ti spiego come lavarli e cosa usare a casa. Il gloss di rinfresco si rifà in mezz'ora,
+           senza rifare tutta la schiaritura.</p>
+      </div>
+    </div>
+
+    <h3 class="tit" style="font-size:1.4rem;margin:0 0 14px">Prezzi indicativi</h3>
+    <table class="listino">
+      <tr><td>Taglio e piega<small>donna</small></td><td class="daconfermare">da confermare</td></tr>
+      <tr><td>Piega<small>corta, media, lunga</small></td><td class="daconfermare">da confermare</td></tr>
+      <tr><td>Colore / ritocco radice<small>con gloss di chiusura</small></td><td class="daconfermare">da confermare</td></tr>
+      <tr><td>Schiariture e teasylights<small>prezzo su misura dopo la consulenza</small></td><td class="daconfermare">da confermare</td></tr>
+      <tr><td>Correzione colore<small>si valuta caso per caso</small></td><td class="daconfermare">da confermare</td></tr>
+      <tr><td>Trattamento ricostruttivo<small>Redken · Kevin Murphy</small></td><td class="daconfermare">da confermare</td></tr>
+    </table>
+    <p class="avviso">Nota per Mery: i prezzi sono l'unica cosa che non ho voluto inventare.
+       Dammi i tuoi "da …" e li metto al posto di queste righe.</p>
+  </div>
+</section>
+
+<section class="banda" id="mery">
+  <div class="wrap chi">
+    <img src="assets/foto/biondo-liscio-fiori.webp" srcset="assets/foto/biondo-liscio-fiori-sm.webp 700w, assets/foto/biondo-liscio-fiori.webp 1080w" sizes="(max-width:820px) 92vw, 40vw" width="1080" height="1279" alt="Schiaritura bionda su capelli lisci nel salone di Arco" loading="lazy">
+    <div>
+      <h2 class="tit">Mi chiamo Mery e il mio mestiere è il colore</h2>
+      <p>Il salone è in via Santa Caterina, ad Arco. Ci lavoro io: chi entra trova sempre la stessa
+         persona, quella che ha fatto il colore la volta prima e sa cos'è successo dopo.</p>
+      <p>Continuo a studiare — l'ultimo corso è stato con una delle formatrici di biondo più
+         conosciute al mondo — e lavoro con Redken e Kevin Murphy perché su schiariture e gloss
+         mi danno risultati che reggono nel tempo.</p>
+      <p class="citazione">“Non c'è una tecnica giusta o sbagliata. C'è quella che ti rende unica.”</p>
+    </div>
+  </div>
+</section>
+
+<section class="banda" id="domande">
+  <div class="wrap">
+    <h2 class="tit">Le domande che mi fanno più spesso</h2>
+    <div class="voce"><h3>Devo prenotare?</h3><p>Sì, si lavora solo su appuntamento: così ognuna ha il suo tempo e non aspetta. Il modo più veloce è WhatsApp, anche fuori orario: leggo appena posso.</p></div>
+    <div class="voce"><h3>Ho fatto il colore altrove e non mi piace</h3><p>Capita spesso. Mandami una foto alla luce naturale: ti dico se si sistema in una volta o se servono più passaggi, e cosa comporta per il capello.</p></div>
+    <div class="voce"><h3>Quanto costa?</h3><p>Dipende da lunghezza, base di partenza e risultato: il prezzo te lo dico prima di iniziare, in consulenza, e non cambia alla cassa.</p></div>
+    <div class="voce"><h3>Che prodotti usi?</h3><p>Redken e Kevin Murphy — schiariture, gloss e trattamenti ricostruttivi.</p></div>
+    <div class="voce"><h3>Fai anche taglio uomo?</h3><p>Sì, taglio donna e uomo, piega e acconciature.</p></div>
+  </div>
+</section>
+
+<section class="banda scura" id="recensioni">
+  <div class="wrap">
+    <h2 class="tit">Quello che dicono le clienti</h2>
+    <div class="voto">
+      <b>4,8</b>
+      <span class="stelle" aria-hidden="true">★★★★★</span>
+      <span>su 67 recensioni Google</span>
+    </div>
+    <p class="sotto">È il voto delle clienti che sono già state qui. Se vuoi leggerle una per una,
+       sono tutte sulla scheda Google del salone.</p>
+    <a class="cta chiara" href="https://www.google.com/maps/search/?api=1&amp;query=Mery+Hair+Atelie+Arco" target="_blank" rel="noopener">Leggi le recensioni su Google</a>
+  </div>
+</section>
+
+<section class="banda castano" id="dove">
+  <div class="wrap dove">
+    <div>
+      <h2 class="tit">Si lavora su appuntamento</h2>
+      <p class="sotto">Scrivimi su WhatsApp con il servizio che ti serve e il giorno che preferisci:
+         ti rispondo appena ho le mani libere. Ricevo da Arco, Riva del Garda, Torbole e Dro.</p>
+      <address class="indirizzo">
+        Mery Hair Atelie<br>
+        Via S. Caterina, 35, 38062 Arco TN<br>
+        <a class="tel" href="tel:+390464873636" style="color:inherit">0464 873636</a>
+      </address>
+      <div class="azioni" style="margin-top:0">
+        <a class="cta chiara" href="https://www.google.com/maps/search/?api=1&amp;query=Via+S.+Caterina+35,+38062+Arco+TN" target="_blank" rel="noopener">Apri la mappa</a>
+      </div>
+    </div>
+    <div>
+      <div id="prenota-widget"></div>
+      <table class="orari">
+      <tr><td>Martedì</td><td>9–19</td></tr>
+      <tr><td>Mercoledì</td><td>9–17</td></tr>
+      <tr><td>Giovedì</td><td>9–18</td></tr>
+      <tr><td>Venerdì</td><td>8–19</td></tr>
+      <tr><td>Sabato</td><td>9–17</td></tr>
+      <tr class="chiuso"><td>Domenica</td><td>chiuso</td></tr>
+      <tr class="chiuso"><td>Lunedì</td><td>chiuso</td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap piede">
+    <span>Mery Hair Atelie · Via S. Caterina, 35, 38062 Arco TN · <a href="tel:+390464873636">0464 873636</a></span>
+    <span>
+      <a href="https://www.instagram.com/mery_hair_atelie/" target="_blank" rel="noopener">Instagram</a> ·
+      <a href="https://www.facebook.com/meryhairatelie/" target="_blank" rel="noopener">Facebook</a>
+    </span>
+  </div>
+</footer>
+
+<!-- Modulo richiesta appuntamento: prodotto automazioni/prodotti/prenotazioni -->
+<script src="widget-prenota.js"
+        data-nome="Mery Hair Atelie"
+        data-whatsapp="393451013491"
+        data-telefono="+39 0464 873636"
+        data-colore="#B4561F"
+        data-tipo="appuntamento"
+        data-servizi="Taglio e piega,Colore o ritocco radice,Schiariture e teasylights,Correzione colore,Trattamento capelli,Solo piega"
+        data-orari="09:00-18:00"
+        data-chiuso="dom,lun"></script>
+
+<div class="barraMobile">
+  <a href="https://wa.me/393451013491?text=Ciao%20Mery%2C%20vorrei%20un%20appuntamento" target="_blank" rel="noopener">Scrivi su WhatsApp</a>
+  <a class="secondo" href="tel:+390464873636">Chiama ora</a>
+</div>
+
+<script>
+// Menu a tendina su telefono. Senza JS i link restano raggiungibili scorrendo la pagina.
+(function(){
+  var testata = document.querySelector('header');
+  var bottone = document.querySelector('.hamburger');
+  if(!testata || !bottone) return;
+  function chiudi(){ testata.classList.remove('aperto'); bottone.setAttribute('aria-expanded','false');
+    bottone.setAttribute('aria-label','Apri il menu'); }
+  bottone.addEventListener('click', function(){
+    var aperto = testata.classList.toggle('aperto');
+    bottone.setAttribute('aria-expanded', aperto ? 'true' : 'false');
+    bottone.setAttribute('aria-label', aperto ? 'Chiudi il menu' : 'Apri il menu');
+  });
+  document.querySelectorAll('#menu a').forEach(function(a){ a.addEventListener('click', chiudi); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') chiudi(); });
+  window.addEventListener('resize', function(){ if(window.innerWidth > 900) chiudi(); });
+})();
+
+// Momento firma: le tre foto del nuancier si scoprono dal basso al caricamento.
+// Anche qui l'immagine è visibile di default e l'animazione parte solo se il JS gira.
+(function(){
+  var foto = document.querySelectorAll('.nuancier .tono img');
+  var fermo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(fermo || !foto[0] || !foto[0].animate) return;
+  foto.forEach(function(f, i){
+    f.animate(
+      [{clipPath: 'inset(0 0 100% 0)'}, {clipPath: 'inset(0 0 0 0)'}],
+      {duration: 760, delay: i * 90, easing: 'cubic-bezier(0.16,1,0.3,1)', fill: 'backwards'}
+    );
+  });
+})();
+
+// Le foto sono visibili di default: l'animazione parte solo quando entrano in vista
+// (fill "backwards", quindi se il JS non gira o l'observer non scatta resta tutto visibile).
+(function(){
+  var figure = document.querySelectorAll('.lavori figure');
+  var fermo = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(fermo || !('IntersectionObserver' in window) || !figure[0] || !figure[0].animate) return;
+  var obs = new IntersectionObserver(function(voci){
+    voci.forEach(function(v){
+      if(!v.isIntersecting) return;
+      var i = [].indexOf.call(v.target.parentNode.children, v.target);
+      v.target.animate(
+        [{opacity: 0, transform: 'translateY(14px)'}, {opacity: 1, transform: 'none'}],
+        {duration: 620, delay: (i % 3) * 60, easing: 'cubic-bezier(0.22,1,0.36,1)', fill: 'backwards'}
+      );
+      obs.unobserve(v.target);
+    });
+  }, {rootMargin: '0px 0px -8% 0px'});
+  figure.forEach(function(f){ obs.observe(f); });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HairSalon",
+  "name": "Mery Hair Atelie",
+  "description": "Colorista ad Arco specializzata nel biondo: teasylights, AirTouch, balayage, correzione colore.",
+  "url": "https://prova.stefanopontalti.com/mery-hair-atelie/",
+  "image": "https://prova.stefanopontalti.com/mery-hair-atelie/assets/foto/biondo-champagne-1.webp",
+  "telephone": "+390464873636",
+  "priceRange": "€€",
+  "currenciesAccepted": "EUR",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Via S. Caterina, 35",
+    "addressLocality": "Arco",
+    "addressRegion": "TN",
+    "postalCode": "38062",
+    "addressCountry": "IT"
+  },
+  "geo": { "@type": "GeoCoordinates", "latitude": 45.9186, "longitude": 10.8846 },
+  "areaServed": ["Arco", "Riva del Garda", "Torbole", "Dro", "Alto Garda"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Tuesday", "opens": "09:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Wednesday", "opens": "09:00", "closes": "17:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "09:00", "closes": "18:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Friday", "opens": "08:00", "closes": "19:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "09:00", "closes": "17:00" }
+  ],
+  "sameAs": [
+    "https://www.instagram.com/mery_hair_atelie/",
+    "https://www.facebook.com/meryhairatelie/"
+  ],
+  "makesOffer": [
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Biondo su misura — teasylights, AirTouch, balayage" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Correzione colore" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Ramati e toni caldi" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Taglio e piega" } },
+    { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Trattamenti ricostruttivi" } }
+  ]
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "Devo prenotare?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sì, si lavora solo su appuntamento. Il modo più veloce è WhatsApp al 345 101 3491, anche fuori orario." } },
+    { "@type": "Question", "name": "Ho fatto il colore altrove e non mi piace: si può sistemare?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sì, la correzione colore è uno dei servizi principali. Mandando una foto alla luce naturale si capisce se serve una volta sola o più passaggi." } },
+    { "@type": "Question", "name": "Quanto costa un colore o una schiaritura?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Dipende da lunghezza, base di partenza e risultato. Il prezzo viene detto prima di iniziare, in consulenza." } },
+    { "@type": "Question", "name": "Che prodotti usate?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Redken e Kevin Murphy, per schiariture, gloss e trattamenti ricostruttivi." } },
+    { "@type": "Question", "name": "Fate anche taglio uomo?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sì: taglio donna e uomo, piega e acconciature." } }
+  ]
+}
+</script>
+</body>
+</html>
