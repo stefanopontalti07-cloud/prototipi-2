@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Richiedi un sopralluogo | B2 Serramenti, Trento</title>
+<meta name="claude:search" content="Bozza di sito per un'azienda di serramenti su misura: home, chi siamo e richiesta di sopralluogo. Impaginato come un foglio di rilievo misure, con quote rosse e note a matita da completare insieme al cliente. Prototipo da presentare, non il sito definitivo.">
+<meta name="description" content="Richiedi un sopralluogo per finestre e porte su misura in Trentino-Alto Adige. Ufficio in Via Salorno 2 a Trento, aperto lun-ven 9-12.30 e 14-17.">
+<link rel="preload" href="../assets/fonts/archivo-variabile.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../styles.css">
+<link rel="icon" href="../assets/b2-marchio.svg" type="image/svg+xml">
+
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a4ec47140f614a20b98b8b9c24feddf1"}'></script><!-- End Cloudflare Web Analytics --></head>
+<body>
+<div class="bozza" role="note">
+  <span>Bozza del nuovo sito per B2 Serramenti, preparata da Alessandro Pontalti. Le note in rosso sono da completare insieme.</span>
+  <button type="button" id="note" aria-pressed="false">Nascondi le note della bozza</button>
+</div>
+<div class="foglio">
+<header class="testata">
+  <a class="logo" href="../index.html"><img src="../assets/b2-logo-sito.svg" alt="B2 Serramenti" width="112" height="53"></a>
+  <nav class="menu" aria-label="Menu principale">
+    <a href="../index.html">Home</a>
+    <a href="../chi-siamo/index.html">Chi siamo</a>
+    <a href="../contatti/index.html" aria-current="page">Contatti</a>
+    <a class="btn pieno piccolo" href="../contatti/index.html">Richiedi un sopralluogo</a>
+  </nav>
+</header>
+<main>
+
+<section class="sezione" aria-labelledby="titolo">
+  <div class="titolo-sezione">
+    <h1 id="titolo">Richiedi un sopralluogo</h1>
+    <p>Compila la scheda: ti ricontattiamo per fissare il giorno.</p>
+  </div>
+  <form class="scheda" id="scheda">
+    <div class="riga-scheda">
+      <div class="campo"><label for="nome">Nome e cognome</label><input id="nome" name="nome" autocomplete="name" required></div>
+      <div class="campo"><label for="comune">Comune dei lavori</label><input id="comune" name="comune" autocomplete="address-level2" required></div>
+    </div>
+    <div class="riga-scheda">
+      <div class="campo"><label for="telefono">Telefono</label><input id="telefono" name="telefono" type="tel" autocomplete="tel" required></div>
+      <div class="campo"><label for="email">Email</label><input id="email" name="email" type="email" autocomplete="email"></div>
+    </div>
+    <div class="riga-scheda">
+      <div class="campo"><label for="quanti">Quanti serramenti, più o meno</label>
+        <select id="quanti" name="quanti"><option>1-2</option><option>3-5</option><option>6-10</option><option>più di 10</option><option>non lo so</option></select></div>
+      <div class="campo"><fieldset><legend>Cosa vorresti cambiare</legend>
+        <label class="spunta"><input type="checkbox" name="cosa" value="finestre">Finestre</label>
+        <label class="spunta"><input type="checkbox" name="cosa" value="porte">Porte</label>
+        <label class="spunta"><input type="checkbox" name="cosa" value="oscuranti">Oscuranti</label>
+        <label class="spunta"><input type="checkbox" name="cosa" value="non so ancora">Non so ancora</label>
+      </fieldset></div>
+    </div>
+    <div class="riga-scheda">
+      <div class="campo intero"><label for="note">Note</label><textarea id="note" name="note" placeholder="Es. finestre del soggiorno, entra freddo e rumore dalla strada"></textarea></div>
+    </div>
+    <div class="invio">
+      <small>Si apre il tuo programma di posta con la richiesta già scritta. Usiamo i tuoi dati solo per ricontattarti.</small>
+      <button class="btn pieno" type="submit">Invia la richiesta</button>
+    </div>
+  </form>
+  <p class="nota-bozza" style="margin-top:1.4rem">sul sito vero la scheda arriva direttamente nella vostra email, senza aprire il programma di posta; serve anche l'informativa privacy.</p>
+</section>
+
+<section class="sezione" aria-labelledby="t-diretti">
+  <div class="titolo-sezione"><h2 id="t-diretti">Oppure scrivici direttamente</h2></div>
+  <div class="firme">
+    <div class="firma"><div class="nome">Ufficio</div><a href="mailto:info@b2trento.it">info@b2trento.it</a></div>
+    <div class="firma"><div class="nome">Lorenzo Buzzotta</div><a href="mailto:lorenzo.buzzotta@b2trento.it">lorenzo.buzzotta@b2trento.it</a></div>
+    <div class="firma"><div class="nome">Alessandro Brancato</div><a href="mailto:alessandro.brancato@b2trento.it">alessandro.brancato@b2trento.it</a></div>
+  </div>
+  <dl class="da-compilare orari-ufficio">
+    <div><dt>Ufficio</dt><dd>Via Salorno 2, 38121 Trento<br>dal lunedì al venerdì, 9-12.30 e 14-17<br><a href="https://www.google.com/maps/search/?api=1&amp;query=B2+Serramenti+Via+Salorno+2+38121+Trento" rel="noopener">Apri la mappa su Google Maps</a></dd></div>
+    <div><dt>Zona</dt><dd>tutto il Trentino-Alto Adige; per lavori grandi anche fuori regione</dd></div>
+  </dl>
+</section>
+
+</main>
+<footer class="cartiglio">
+  <div class="grande"><img src="../assets/b2-logo-sito.svg" alt="" width="84" height="40"><div><span class="et">Ditta</span><span class="val">B2 Serramenti</span></div></div>
+  <div><span class="et">Referenti</span><span class="val">Lorenzo Buzzotta<br>Alessandro Brancato</span></div>
+  <div><span class="et">Email</span><span class="val"><a href="mailto:info@b2trento.it">info@b2trento.it</a></span></div>
+  <div><span class="et">Sede</span><span class="val">Via Salorno 2, 38121 Trento</span><a class="et" href="https://www.google.com/maps/search/?api=1&amp;query=B2+Serramenti+Via+Salorno+2+38121+Trento" rel="noopener">Apri la mappa</a></div>
+  <div><span class="et">Ufficio</span><span class="val">lun-ven</span><span class="orari">9-12.30 e 14-17</span></div>
+  <div><span class="et">B2 S.r.l.s.</span><span class="val">P.IVA 02843170222</span></div>
+  <div><span class="et">Disegno</span><span class="val">Bozza n. 1, dicembre 2026</span><a href="#" class="et">Privacy e cookie</a></div>
+</footer>
+</div>
+<div class="barra">
+  <a class="btn pieno" href="../contatti/index.html">Richiedi un sopralluogo</a>
+  <a class="btn vuoto" href="mailto:info@b2trento.it">Scrivici</a>
+</div>
+<script src="../app.js" defer></script>
+</body>
+</html>
